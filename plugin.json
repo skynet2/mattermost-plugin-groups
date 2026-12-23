@@ -1,0 +1,12 @@
+{
+  "id": "io.github.skynet2.groups",
+  "name": "Group Mentions",
+  "description": "Mention a group of people with @group on Mattermost Team Edition.",
+  "homepage_url": "https://github.com/skynet2/mattermost-plugin-groups",
+  "support_url": "https://github.com/skynet2/mattermost-plugin-groups/issues",
+  "version": "0.1.0",
+  "min_server_version": "11.7.0",
+  "server": {
+    "executables": {}
+  }
+}
